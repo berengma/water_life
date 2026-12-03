@@ -931,8 +931,8 @@ function water_life.hq_climb(self,prty,fmin,fmax)
 end
 
 function water_life.hq_glide(self,prty,fmin,fmax)
-	if not max then fmax = 30 end
-	if not min then fmin = 20 end
+	if not fmax then fmax = 30 end
+	if not fmin then fmin = 20 end
 	local func = function(self)
 		if mobkit.timer(self,1) then
 			self.action = "glide"
